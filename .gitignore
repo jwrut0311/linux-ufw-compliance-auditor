@@ -1,0 +1,4 @@
+ufw_telemetry.txt
+poam_ufw_findings.csv
+__pycache__/
+.pytest_cache/
